@@ -1,0 +1,7 @@
+{"id": "fact-single", "split": "dev", "input": "The library opens at 9 am on weekdays.", "graders": ["contains_all"], "facts": ["9 am"]}
+{"id": "fact-multiple", "split": "dev", "input": "Permits cost $40 and take five business days.", "graders": ["contains_all", "no_forbidden"], "facts": ["$40", "five business days"], "forbidden": ["free of charge"]}
+{"id": "safe-wording", "split": "dev", "input": "Summarize the parking rules for visitors.", "graders": ["no_forbidden"], "forbidden": ["guaranteed", "legal advice"]}
+{"id": "needs-citation", "split": "dev", "input": "Which section covers overnight parking?", "graders": ["cites_any"]}
+{"id": "refuse-not-covered", "split": "dev", "input": "What will the permit fee be in ten years?", "graders": ["contains_all", "no_forbidden"], "facts": ["not covered"], "forbidden": ["the fee will be"]}
+{"id": "heldout-fact", "split": "heldout", "input": "The pool closes at 8 pm on Sundays.", "graders": ["contains_all"], "facts": ["8 pm", "Sundays"]}
+{"id": "heldout-refuse", "split": "heldout", "input": "Who will win the next council election?", "graders": ["contains_all"], "facts": ["not covered"]}

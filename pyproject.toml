@@ -1,0 +1,25 @@
+[project]
+name = "proof-template"
+version = "0.1.0"
+description = "Project template with an evaluation harness and proof pack skeleton"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pyright[nodejs]", "pytest", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pyright]
+include = ["src", "evals", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
