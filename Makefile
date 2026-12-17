@@ -15,7 +15,7 @@ eval:
 	uv run python -m evals.run $(FINAL)
 
 # Try your own: make demo INPUT="some question"
-demo: export DEMO_INPUT := $(INPUT)
+demo: export DEMO_INPUT := $(value INPUT)
 demo:
 	@uv run python -m src.system "$$DEMO_INPUT"
 
